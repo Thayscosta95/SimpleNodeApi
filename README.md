@@ -11,6 +11,4 @@ Uma **API REST simples** construída com **Node.js** e **Express**, seguindo boa
 - JavaScript (ES6+)  
 - Nodemon (para desenvolvimento)
 
----
 
-## 📂 Estrutura do projeto
